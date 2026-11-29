@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 22:46",
+  "generated_at": "2026-11-29 23:01",
   "disclaimer": "個人の検証用の機械的な出力。投資助言ではない。取引所への注文は行わない。",
   "rules": {
     "buy_requires": "検証で信頼性『中』の戦略のシグナルが最新確定足で出ている・手数料込みRR>=1.5・中期が下降でない・データ正常",
@@ -18,23 +18,23 @@
       "product": "BTC_JPY",
       "latest_closed": {
         "5m": {
-          "bar": "2026-11-29 22:40",
-          "close": 9497167.0,
+          "bar": "2026-11-29 22:55",
+          "close": 9519887.0,
           "source": "bitflyer"
         },
         "15m": {
-          "bar": "2026-11-29 22:30",
-          "close": 9497167.0,
+          "bar": "2026-11-29 22:45",
+          "close": 9519887.0,
           "source": "bitflyer"
         },
         "30m": {
-          "bar": "2026-11-29 22:00",
-          "close": 9532539.0,
+          "bar": "2026-11-29 22:30",
+          "close": 9519887.0,
           "source": "bitflyer"
         },
         "1h": {
-          "bar": "2026-11-29 21:00",
-          "close": 9405033.0,
+          "bar": "2026-11-29 22:00",
+          "close": 9519887.0,
           "source": "bitflyer"
         },
         "4h": {
@@ -51,22 +51,22 @@
       "trend_by_timeframe": {
         "5m": {
           "label": "上昇",
-          "score": 4,
-          "structure": "高値切り下げ・安値切り上げ（収束）"
+          "score": 5,
+          "structure": "高値・安値とも切り上げ（上昇構造）"
         },
         "15m": {
-          "label": "横ばい・方向感なし",
-          "score": 1,
+          "label": "やや上昇",
+          "score": 2,
           "structure": "高値切り下げ・安値切り上げ（収束）"
         },
         "30m": {
           "label": "横ばい・方向感なし",
-          "score": -1,
+          "score": 0,
           "structure": "高値切り上げ・安値切り下げ（拡散）"
         },
         "1h": {
-          "label": "下降",
-          "score": -4,
+          "label": "横ばい・方向感なし",
+          "score": -1,
           "structure": "高値切り上げ・安値切り下げ（拡散）"
         },
         "4h": {
@@ -83,109 +83,53 @@
       "multi_timeframe": {
         "by_timeframe": {
           "5m": "上昇",
-          "15m": "方向感なし",
+          "15m": "上昇",
           "30m": "方向感なし",
-          "1h": "下降",
+          "1h": "方向感なし",
           "4h": "下降",
           "1d": "下降"
         },
         "groups": {
-          "短期(5m-30m)": "方向感なし",
+          "短期(5m-30m)": "上昇",
           "中期(1h-4h)": "下降",
           "長期(1d)": "下降"
         },
         "aligned": false,
         "conflicts": [
-          "5m足は上昇、1h/4h/1d足は下降。上位足の下降の中の戻り（反発）の可能性"
+          "5m/15m足は上昇、4h/1d足は下降。上位足の下降の中の戻り（反発）の可能性"
         ]
       },
       "levels_1h": {
         "support": [
           {
-            "price": 9376828.0,
+            "price": 9478385.0,
             "touches": 2,
-            "last_touch": 1795791600,
-            "last_touch_jst": "2026-11-28 00:00",
-            "bars_since_touch": 45,
-            "distance_atr": -0.52,
+            "last_touch": 1795906800,
+            "last_touch_jst": "2026-11-29 08:00",
+            "bars_since_touch": 14,
+            "distance_atr": -0.64,
             "points": [
               {
-                "time": 1795572000,
-                "time_jst": "2026-11-25 11:00",
-                "price": 9380000.0,
-                "kind": "low"
+                "time": 1795593600,
+                "time_jst": "2026-11-25 17:00",
+                "price": 9468882.0,
+                "kind": "high"
               },
               {
-                "time": 1795791600,
-                "time_jst": "2026-11-28 00:00",
-                "price": 9373655.0,
-                "kind": "low"
+                "time": 1795906800,
+                "time_jst": "2026-11-29 08:00",
+                "price": 9487888.0,
+                "kind": "high"
               }
             ]
           },
           {
-            "price": 9319890.0,
-            "touches": 1,
-            "last_touch": 1795590000,
-            "last_touch_jst": "2026-11-25 16:00",
-            "bars_since_touch": 101,
-            "distance_atr": -1.56,
-            "points": [
-              {
-                "time": 1795590000,
-                "time_jst": "2026-11-25 16:00",
-                "price": 9319890.0,
-                "kind": "low"
-              }
-            ]
-          },
-          {
-            "price": 9103853.0,
-            "touches": 1,
-            "last_touch": 1795615200,
-            "last_touch_jst": "2026-11-25 23:00",
-            "bars_since_touch": 94,
-            "distance_atr": -5.51,
-            "points": [
-              {
-                "time": 1795615200,
-                "time_jst": "2026-11-25 23:00",
-                "price": 9103853.0,
-                "kind": "low"
-              }
-            ]
-          }
-        ],
-        "resistance": [
-          {
-            "price": 9417000.0,
-            "touches": 2,
-            "last_touch": 1795870800,
-            "last_touch_jst": "2026-11-28 22:00",
-            "bars_since_touch": 23,
-            "distance_atr": 0.22,
-            "points": [
-              {
-                "time": 1795539600,
-                "time_jst": "2026-11-25 02:00",
-                "price": 9430000.0,
-                "kind": "low"
-              },
-              {
-                "time": 1795870800,
-                "time_jst": "2026-11-28 22:00",
-                "price": 9404000.0,
-                "kind": "low"
-              }
-            ]
-          },
-          {
-            "price": 9442547.0,
-            "touches": 4,
+            "price": 9440037.0,
+            "touches": 5,
             "last_touch": 1795914000,
             "last_touch_jst": "2026-11-29 10:00",
-            "bars_since_touch": 11,
-            "distance_atr": 0.69,
+            "bars_since_touch": 12,
+            "distance_atr": -1.24,
             "points": [
               {
                 "time": 1795489200,
@@ -197,6 +141,12 @@
                 "time": 1795514400,
                 "time_jst": "2026-11-24 19:00",
                 "price": 9454110.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795539600,
+                "time_jst": "2026-11-25 02:00",
+                "price": 9430000.0,
                 "kind": "low"
               },
               {
@@ -214,23 +164,109 @@
             ]
           },
           {
-            "price": 9478385.0,
-            "touches": 2,
-            "last_touch": 1795906800,
-            "last_touch_jst": "2026-11-29 08:00",
-            "bars_since_touch": 13,
-            "distance_atr": 1.34,
+            "price": 9385885.0,
+            "touches": 3,
+            "last_touch": 1795870800,
+            "last_touch_jst": "2026-11-28 22:00",
+            "bars_since_touch": 24,
+            "distance_atr": -2.08,
             "points": [
               {
-                "time": 1795593600,
-                "time_jst": "2026-11-25 17:00",
-                "price": 9468882.0,
+                "time": 1795572000,
+                "time_jst": "2026-11-25 11:00",
+                "price": 9380000.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795791600,
+                "time_jst": "2026-11-28 00:00",
+                "price": 9373655.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795870800,
+                "time_jst": "2026-11-28 22:00",
+                "price": 9404000.0,
+                "kind": "low"
+              }
+            ]
+          }
+        ],
+        "resistance": [
+          {
+            "price": 9522468.0,
+            "touches": 4,
+            "last_touch": 1795935600,
+            "last_touch_jst": "2026-11-29 16:00",
+            "bars_since_touch": 6,
+            "distance_atr": 0.04,
+            "points": [
+              {
+                "time": 1795705200,
+                "time_jst": "2026-11-27 00:00",
+                "price": 9534800.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795816800,
+                "time_jst": "2026-11-28 07:00",
+                "price": 9509242.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795885200,
+                "time_jst": "2026-11-29 02:00",
+                "price": 9525829.0,
                 "kind": "high"
               },
               {
-                "time": 1795906800,
-                "time_jst": "2026-11-29 08:00",
-                "price": 9487888.0,
+                "time": 1795935600,
+                "time_jst": "2026-11-29 16:00",
+                "price": 9520000.0,
+                "kind": "high"
+              }
+            ]
+          },
+          {
+            "price": 9561846.0,
+            "touches": 1,
+            "last_touch": 1795557600,
+            "last_touch_jst": "2026-11-25 07:00",
+            "bars_since_touch": 111,
+            "distance_atr": 0.65,
+            "points": [
+              {
+                "time": 1795557600,
+                "time_jst": "2026-11-25 07:00",
+                "price": 9561846.0,
+                "kind": "high"
+              }
+            ]
+          },
+          {
+            "price": 9606626.0,
+            "touches": 3,
+            "last_touch": 1795831200,
+            "last_touch_jst": "2026-11-28 11:00",
+            "bars_since_touch": 35,
+            "distance_atr": 1.35,
+            "points": [
+              {
+                "time": 1795672800,
+                "time_jst": "2026-11-26 15:00",
+                "price": 9599972.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795734000,
+                "time_jst": "2026-11-27 08:00",
+                "price": 9604012.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795831200,
+                "time_jst": "2026-11-28 11:00",
+                "price": 9615894.0,
                 "kind": "high"
               }
             ]
@@ -372,56 +408,56 @@
       "scenarios": [
         {
           "name": "強気",
-          "condition": "1時間足の終値が抵抗線 9,417,000 を上抜けて維持",
-          "target": 9442547,
-          "invalidation": "終値が支持線 9,376,828 を割る",
+          "condition": "1時間足の終値が抵抗線 9,522,468 を上抜けて維持",
+          "target": 9606626,
+          "invalidation": "終値が支持線 9,478,385 を割る",
           "historical_probability": {
-            "value": 0.513,
-            "all_periods": 0.554,
-            "meaning": "24時間以内に 9,417,000（+0.13%）に先に届いた割合"
+            "value": 0.697,
+            "all_periods": 0.736,
+            "meaning": "24時間以内に 9,522,468（+0.03%）に先に届いた割合"
           }
         },
         {
           "name": "中立",
-          "condition": "9,376,828〜9,417,000 のレンジ内で推移",
+          "condition": "9,478,385〜9,522,468 のレンジ内で推移",
           "target": null,
           "invalidation": "どちらかの線を終値で抜ける",
           "historical_probability": {
-            "value": 0.001,
+            "value": 0.0,
             "all_periods": 0.0,
             "meaning": "24時間以内にどちらにも届かなかった割合"
           }
         },
         {
           "name": "弱気",
-          "condition": "1時間足の終値が支持線 9,376,828 を割る",
-          "target": 9267454,
-          "invalidation": "抵抗線 9,417,000 を回復",
+          "condition": "1時間足の終値が支持線 9,478,385 を割る",
+          "target": 9440037,
+          "invalidation": "抵抗線 9,522,468 を回復",
           "historical_probability": {
-            "value": 0.486,
-            "all_periods": 0.446,
-            "meaning": "24時間以内に 9,376,828（-0.3%）に先に届いた割合"
+            "value": 0.303,
+            "all_periods": 0.264,
+            "meaning": "24時間以内に 9,478,385（-0.44%）に先に届いた割合"
           }
         }
       ],
       "base_rates": {
-        "n": 5038,
-        "up_first": 0.513,
-        "down_first": 0.486,
-        "neither": 0.001,
+        "n": 5039,
+        "up_first": 0.697,
+        "down_first": 0.303,
+        "neither": 0.0,
         "horizon_hours": 24,
-        "up_pct": 0.13,
-        "down_pct": 0.3,
+        "up_pct": 0.03,
+        "down_pct": 0.44,
         "condition": "4h下降",
         "kind": "過去頻度（GMO・bitFlyer の1時間足 約400日。時点が重なるので独立なサンプル数は n より少ない）",
         "unconditional": {
-          "n": 10182,
-          "up_first": 0.554,
-          "down_first": 0.446,
+          "n": 10183,
+          "up_first": 0.736,
+          "down_first": 0.264,
           "neither": 0.0,
           "horizon_hours": 24,
-          "up_pct": 0.13,
-          "down_pct": 0.3,
+          "up_pct": 0.03,
+          "down_pct": 0.44,
           "condition": "全時点",
           "kind": "過去頻度（GMO・bitFlyer の1時間足 約400日。時点が重なるので独立なサンプル数は n より少ない）"
         }
@@ -430,22 +466,22 @@
         {
           "type": "支持線からの反発を待つ",
           "strategy": "A",
-          "trigger": "1時間足の安値が 9,376,828.0 付近（+0.3ATR 以内）まで下げ、陽線で線の上で引ける",
+          "trigger": "1時間足の安値が 9,478,385.0 付近（+0.3ATR 以内）まで下げ、陽線で線の上で引ける",
           "plan": {
-            "entry": 9393234,
-            "stop": 9322141,
-            "target": 9417000,
-            "stop_pct": 0.81,
-            "target_pct": 0.2,
+            "entry": 9497719,
+            "stop": 9413938,
+            "target": 9522468,
+            "stop_pct": 0.93,
+            "target_pct": 0.21,
             "amount_jpy": 800000,
-            "qty": 0.085125,
-            "pnl_at_target_jpy": -779,
-            "pnl_at_stop_jpy": -9634,
-            "net_rr": -0.08,
+            "qty": 0.084189,
+            "pnl_at_target_jpy": -719,
+            "pnl_at_stop_jpy": -10633,
+            "net_rr": -0.07,
             "fees_round_trip_jpy": 2400,
             "flags": [
-              "損切り幅 0.81% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR -0.08 < 1.5"
+              "損切り幅 0.93% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
+              "手数料込みRR -0.07 < 1.5"
             ]
           },
           "backtest": {
@@ -469,22 +505,22 @@
         {
           "type": "抵抗線ブレイク（出来高急増つき）",
           "strategy": "D",
-          "trigger": "1時間足の終値が 9,417,000.0 を ATR×0.1 以上上抜け、出来高が20本平均の2倍以上",
+          "trigger": "1時間足の終値が 9,522,468.0 を ATR×0.1 以上上抜け、出来高が20本平均の2倍以上",
           "plan": {
-            "entry": 9422469,
-            "stop": 9362313,
-            "target": 9442547,
-            "stop_pct": 0.69,
-            "target_pct": 0.16,
+            "entry": 9528913,
+            "stop": 9458021,
+            "target": 9606626,
+            "stop_pct": 0.79,
+            "target_pct": 0.77,
             "amount_jpy": 800000,
-            "qty": 0.084861,
-            "pnl_at_target_jpy": -1098,
-            "pnl_at_stop_jpy": -8690,
-            "net_rr": -0.13,
+            "qty": 0.083913,
+            "pnl_at_target_jpy": 3712,
+            "pnl_at_stop_jpy": -9531,
+            "net_rr": 0.39,
             "fees_round_trip_jpy": 2400,
             "flags": [
-              "損切り幅 0.69% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR -0.13 < 1.5"
+              "損切り幅 0.79% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
+              "手数料込みRR 0.39 < 1.5"
             ]
           },
           "backtest": {
@@ -508,22 +544,22 @@
         {
           "type": "ブレイク後の押し目",
           "strategy": "C",
-          "trigger": "9,417,000.0 を上抜けた後、10本以内に線の近くまで戻り線の上で引ける",
+          "trigger": "9,522,468.0 を上抜けた後、10本以内に線の近くまで戻り線の上で引ける",
           "plan": {
-            "entry": 9433406,
-            "stop": 9362313,
-            "target": 9442547,
-            "stop_pct": 0.8,
-            "target_pct": 0.05,
+            "entry": 9541802,
+            "stop": 9458021,
+            "target": 9606626,
+            "stop_pct": 0.93,
+            "target_pct": 0.63,
             "amount_jpy": 800000,
-            "qty": 0.084763,
-            "pnl_at_target_jpy": -2026,
-            "pnl_at_stop_jpy": -9609,
-            "net_rr": -0.21,
+            "qty": 0.0838,
+            "pnl_at_target_jpy": 2625,
+            "pnl_at_stop_jpy": -10601,
+            "net_rr": 0.25,
             "fees_round_trip_jpy": 2400,
             "flags": [
-              "損切り幅 0.80% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR -0.21 < 1.5"
+              "損切り幅 0.93% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
+              "手数料込みRR 0.25 < 1.5"
             ]
           },
           "backtest": {
@@ -551,8 +587,8 @@
           "name": "抵抗線突破後の押し目買い",
           "timeframe": "1h",
           "params": "pullback_atr=0.3,rr=1.5",
-          "bars_ago": 0,
-          "is_latest_bar": true,
+          "bars_ago": 1,
+          "is_latest_bar": false,
           "signal_bar": "2026-11-29 21:00",
           "close": 9405033,
           "stop": 9322141,
@@ -574,22 +610,51 @@
             "oos_to": "2026-11-16",
             "available": true,
             "has_edge": false
+          }
+        },
+        {
+          "strategy": "D",
+          "name": "出来高急増を伴うブレイクアウト",
+          "timeframe": "1h",
+          "params": "vol_min=3.0,rr=2.0",
+          "bars_ago": 0,
+          "is_latest_bar": true,
+          "signal_bar": "2026-11-29 22:00",
+          "close": 9519887,
+          "stop": 9352553,
+          "target": 9854554,
+          "max_hold_bars": 72,
+          "backtest": {
+            "trades": 53,
+            "win_rate": 0.358,
+            "expectancy_r": -0.398,
+            "expectancy_jpy": -2116.0,
+            "ci95_r_low": -0.753,
+            "ci95_r_high": -0.038,
+            "profit_factor": 0.59,
+            "max_drawdown_pct": 19.57,
+            "p_vs_random": 0.37,
+            "edge_vs_random_r": 0.05,
+            "reliability": "低（検証期間で期待値が明確に負）",
+            "oos_from": "2026-01-20",
+            "oos_to": "2026-11-16",
+            "available": true,
+            "has_edge": false
           },
           "plan": {
-            "entry": 9405033,
-            "stop": 9322141,
-            "target": 9529371,
-            "stop_pct": 0.93,
-            "target_pct": 1.27,
-            "amount_jpy": 800000,
-            "qty": 0.085018,
-            "pnl_at_target_jpy": 7756,
-            "pnl_at_stop_jpy": -10627,
-            "net_rr": 0.73,
-            "fees_round_trip_jpy": 2400,
+            "entry": 9519887,
+            "stop": 9352553,
+            "target": 9854554,
+            "stop_pct": 1.81,
+            "target_pct": 3.46,
+            "amount_jpy": 442765,
+            "qty": 0.046486,
+            "pnl_at_target_jpy": 13985,
+            "pnl_at_stop_jpy": -9750,
+            "net_rr": 1.43,
+            "fees_round_trip_jpy": 1328,
             "flags": [
-              "損切り幅 0.93% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR 0.73 < 1.5"
+              "手数料込みRR 1.43 < 1.5"
             ]
           }
         }
@@ -598,33 +663,33 @@
       "decision": "見送り",
       "recommended_amount_jpy": 0,
       "reasons": [
-        "C 抵抗線突破後の押し目買い のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、手数料込みRR 0.73、中期（1h/4h）が下降",
+        "D 出来高急増を伴うブレイクアウト のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、手数料込みRR 1.43、中期（1h/4h）が下降",
         "中期（1h/4h）が下降。現物ロングのみなので逆風",
         "この銘柄で、ウォークフォワード検証で期待値が正と確認できた戦略が1つも無い"
       ],
-      "data_as_of": "2026-11-29 22:45"
+      "data_as_of": "2026-11-29 23:00"
     },
     "ETH_JPY": {
       "product": "ETH_JPY",
       "latest_closed": {
         "5m": {
-          "bar": "2026-11-29 22:40",
-          "close": 263573.0,
+          "bar": "2026-11-29 22:55",
+          "close": 263801.0,
           "source": "bitflyer"
         },
         "15m": {
-          "bar": "2026-11-29 22:30",
-          "close": 263573.0,
+          "bar": "2026-11-29 22:45",
+          "close": 263801.0,
           "source": "bitflyer"
         },
         "30m": {
-          "bar": "2026-11-29 22:00",
-          "close": 263958.0,
+          "bar": "2026-11-29 22:30",
+          "close": 263801.0,
           "source": "bitflyer"
         },
         "1h": {
-          "bar": "2026-11-29 21:00",
-          "close": 260410.0,
+          "bar": "2026-11-29 22:00",
+          "close": 263801.0,
           "source": "bitflyer"
         },
         "4h": {
@@ -651,12 +716,12 @@
         },
         "30m": {
           "label": "横ばい・方向感なし",
-          "score": -1,
+          "score": 0,
           "structure": "高値切り上げ・安値切り下げ（拡散）"
         },
         "1h": {
-          "label": "下降",
-          "score": -4,
+          "label": "やや下降",
+          "score": -3,
           "structure": "高値切り上げ・安値切り下げ（拡散）"
         },
         "4h": {
@@ -692,53 +757,35 @@
       "levels_1h": {
         "support": [
           {
-            "price": 259674.0,
-            "touches": 1,
-            "last_touch": 1795590000,
-            "last_touch_jst": "2026-11-25 16:00",
-            "bars_since_touch": 101,
-            "distance_atr": -0.38,
+            "price": 262105.0,
+            "touches": 2,
+            "last_touch": 1795849200,
+            "last_touch_jst": "2026-11-28 16:00",
+            "bars_since_touch": 30,
+            "distance_atr": -0.78,
             "points": [
               {
-                "time": 1795590000,
-                "time_jst": "2026-11-25 16:00",
-                "price": 259674.0,
+                "time": 1795575600,
+                "time_jst": "2026-11-25 12:00",
+                "price": 262311.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795849200,
+                "time_jst": "2026-11-28 16:00",
+                "price": 261899.0,
                 "kind": "low"
               }
             ]
           },
           {
-            "price": 255710.0,
-            "touches": 1,
-            "last_touch": 1795615200,
-            "last_touch_jst": "2026-11-25 23:00",
-            "bars_since_touch": 94,
-            "distance_atr": -2.43,
-            "points": [
-              {
-                "time": 1795615200,
-                "time_jst": "2026-11-25 23:00",
-                "price": 255710.0,
-                "kind": "low"
-              }
-            ]
-          }
-        ],
-        "resistance": [
-          {
-            "price": 261040.0,
-            "touches": 4,
+            "price": 261138.0,
+            "touches": 3,
             "last_touch": 1795914000,
             "last_touch_jst": "2026-11-29 10:00",
-            "bars_since_touch": 11,
-            "distance_atr": 0.33,
+            "bars_since_touch": 12,
+            "distance_atr": -1.22,
             "points": [
-              {
-                "time": 1795791600,
-                "time_jst": "2026-11-28 00:00",
-                "price": 260743.0,
-                "kind": "low"
-              },
               {
                 "time": 1795870800,
                 "time_jst": "2026-11-28 22:00",
@@ -760,40 +807,48 @@
             ]
           },
           {
-            "price": 262105.0,
+            "price": 260208.0,
             "touches": 2,
-            "last_touch": 1795849200,
-            "last_touch_jst": "2026-11-28 16:00",
-            "bars_since_touch": 29,
-            "distance_atr": 0.88,
+            "last_touch": 1795791600,
+            "last_touch_jst": "2026-11-28 00:00",
+            "bars_since_touch": 46,
+            "distance_atr": -1.64,
             "points": [
               {
-                "time": 1795575600,
-                "time_jst": "2026-11-25 12:00",
-                "price": 262311.0,
+                "time": 1795590000,
+                "time_jst": "2026-11-25 16:00",
+                "price": 259674.0,
                 "kind": "low"
               },
               {
-                "time": 1795849200,
-                "time_jst": "2026-11-28 16:00",
-                "price": 261899.0,
+                "time": 1795791600,
+                "time_jst": "2026-11-28 00:00",
+                "price": 260743.0,
                 "kind": "low"
               }
             ]
-          },
+          }
+        ],
+        "resistance": [
           {
-            "price": 263721.0,
-            "touches": 3,
+            "price": 263862.0,
+            "touches": 4,
             "last_touch": 1795935600,
             "last_touch_jst": "2026-11-29 16:00",
-            "bars_since_touch": 5,
-            "distance_atr": 1.71,
+            "bars_since_touch": 6,
+            "distance_atr": 0.03,
             "points": [
               {
                 "time": 1795816800,
                 "time_jst": "2026-11-28 07:00",
                 "price": 263754.0,
                 "kind": "low"
+              },
+              {
+                "time": 1795885200,
+                "time_jst": "2026-11-29 02:00",
+                "price": 264288.0,
+                "kind": "high"
               },
               {
                 "time": 1795906800,
@@ -805,6 +860,62 @@
                 "time": 1795935600,
                 "time_jst": "2026-11-29 16:00",
                 "price": 264104.0,
+                "kind": "high"
+              }
+            ]
+          },
+          {
+            "price": 265169.0,
+            "touches": 3,
+            "last_touch": 1795705200,
+            "last_touch_jst": "2026-11-27 00:00",
+            "bars_since_touch": 70,
+            "distance_atr": 0.63,
+            "points": [
+              {
+                "time": 1795489200,
+                "time_jst": "2026-11-24 12:00",
+                "price": 265411.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795536000,
+                "time_jst": "2026-11-25 01:00",
+                "price": 264693.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795705200,
+                "time_jst": "2026-11-27 00:00",
+                "price": 265402.0,
+                "kind": "low"
+              }
+            ]
+          },
+          {
+            "price": 266931.0,
+            "touches": 3,
+            "last_touch": 1795831200,
+            "last_touch_jst": "2026-11-28 11:00",
+            "bars_since_touch": 35,
+            "distance_atr": 1.43,
+            "points": [
+              {
+                "time": 1795514400,
+                "time_jst": "2026-11-24 19:00",
+                "price": 266500.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795734000,
+                "time_jst": "2026-11-27 08:00",
+                "price": 267463.0,
+                "kind": "low"
+              },
+              {
+                "time": 1795831200,
+                "time_jst": "2026-11-28 11:00",
+                "price": 266830.0,
                 "kind": "high"
               }
             ]
@@ -946,18 +1057,18 @@
       "scenarios": [
         {
           "name": "強気",
-          "condition": "1時間足の終値が抵抗線 261,040 を上抜けて維持",
-          "target": 262105,
-          "invalidation": "終値が支持線 259,674 を割る",
+          "condition": "1時間足の終値が抵抗線 263,862 を上抜けて維持",
+          "target": 265169,
+          "invalidation": "終値が支持線 262,105 を割る",
           "historical_probability": {
-            "value": 0.415,
-            "all_periods": 0.434,
-            "meaning": "24時間以内に 261,040（+0.24%）に先に届いた割合"
+            "value": 0.738,
+            "all_periods": 0.767,
+            "meaning": "24時間以内に 263,862（+0.02%）に先に届いた割合"
           }
         },
         {
           "name": "中立",
-          "condition": "259,674〜261,040 のレンジ内で推移",
+          "condition": "262,105〜263,862 のレンジ内で推移",
           "target": null,
           "invalidation": "どちらかの線を終値で抜ける",
           "historical_probability": {
@@ -968,34 +1079,34 @@
         },
         {
           "name": "弱気",
-          "condition": "1時間足の終値が支持線 259,674 を割る",
-          "target": 255710,
-          "invalidation": "抵抗線 261,040 を回復",
+          "condition": "1時間足の終値が支持線 262,105 を割る",
+          "target": 261138,
+          "invalidation": "抵抗線 263,862 を回復",
           "historical_probability": {
-            "value": 0.585,
-            "all_periods": 0.566,
-            "meaning": "24時間以内に 259,674（-0.28%）に先に届いた割合"
+            "value": 0.262,
+            "all_periods": 0.233,
+            "meaning": "24時間以内に 262,105（-0.64%）に先に届いた割合"
           }
         }
       ],
       "base_rates": {
-        "n": 5178,
-        "up_first": 0.415,
-        "down_first": 0.585,
+        "n": 5179,
+        "up_first": 0.738,
+        "down_first": 0.262,
         "neither": 0.0,
         "horizon_hours": 24,
-        "up_pct": 0.24,
-        "down_pct": 0.28,
+        "up_pct": 0.02,
+        "down_pct": 0.64,
         "condition": "4h下降",
         "kind": "過去頻度（GMO・bitFlyer の1時間足 約400日。時点が重なるので独立なサンプル数は n より少ない）",
         "unconditional": {
-          "n": 10182,
-          "up_first": 0.434,
-          "down_first": 0.566,
+          "n": 10183,
+          "up_first": 0.767,
+          "down_first": 0.233,
           "neither": 0.0,
           "horizon_hours": 24,
-          "up_pct": 0.24,
-          "down_pct": 0.28,
+          "up_pct": 0.02,
+          "down_pct": 0.64,
           "condition": "全時点",
           "kind": "過去頻度（GMO・bitFlyer の1時間足 約400日。時点が重なるので独立なサンプル数は n より少ない）"
         }
@@ -1004,21 +1115,21 @@
         {
           "type": "支持線からの反発を待つ",
           "strategy": "A",
-          "trigger": "1時間足の安値が 259,674.0 付近（+0.3ATR 以内）まで下げ、陽線で線の上で引ける",
+          "trigger": "1時間足の安値が 262,105.0 付近（+0.3ATR 以内）まで下げ、陽線で線の上で引ける",
           "plan": {
-            "entry": 260254,
-            "stop": 257739,
-            "target": 261040,
-            "stop_pct": 1.05,
-            "target_pct": 0.22,
-            "amount_jpy": 765025,
-            "qty": 2.937177,
-            "pnl_at_target_jpy": -602,
-            "pnl_at_stop_jpy": -11492,
-            "net_rr": -0.05,
-            "fees_round_trip_jpy": 2295,
+            "entry": 262761,
+            "stop": 259918,
+            "target": 263862,
+            "stop_pct": 1.16,
+            "target_pct": 0.34,
+            "amount_jpy": 689013,
+            "qty": 2.620108,
+            "pnl_at_target_jpy": 263,
+            "pnl_at_stop_jpy": -11143,
+            "net_rr": 0.02,
+            "fees_round_trip_jpy": 2067,
             "flags": [
-              "手数料込みRR -0.05 < 1.5"
+              "手数料込みRR 0.02 < 1.5"
             ]
           },
           "backtest": {
@@ -1042,22 +1153,22 @@
         {
           "type": "抵抗線ブレイク（出来高急増つき）",
           "strategy": "D",
-          "trigger": "1時間足の終値が 261,040.0 を ATR×0.1 以上上抜け、出来高が20本平均の2倍以上",
+          "trigger": "1時間足の終値が 263,862.0 を ATR×0.1 以上上抜け、出来高が20本平均の2倍以上",
           "plan": {
-            "entry": 261234,
-            "stop": 259105,
-            "target": 262105,
-            "stop_pct": 0.89,
-            "target_pct": 0.25,
+            "entry": 264081,
+            "stop": 261675,
+            "target": 265169,
+            "stop_pct": 0.99,
+            "target_pct": 0.33,
             "amount_jpy": 800000,
-            "qty": 3.059946,
-            "pnl_at_target_jpy": -376,
-            "pnl_at_stop_jpy": -10809,
-            "net_rr": -0.03,
+            "qty": 3.026955,
+            "pnl_at_target_jpy": 251,
+            "pnl_at_stop_jpy": -11575,
+            "net_rr": 0.02,
             "fees_round_trip_jpy": 2400,
             "flags": [
-              "損切り幅 0.89% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR -0.03 < 1.5"
+              "損切り幅 0.99% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
+              "手数料込みRR 0.02 < 1.5"
             ]
           },
           "backtest": {
@@ -1081,21 +1192,21 @@
         {
           "type": "ブレイク後の押し目",
           "strategy": "C",
-          "trigger": "261,040.0 を上抜けた後、10本以内に線の近くまで戻り線の上で引ける",
+          "trigger": "263,862.0 を上抜けた後、10本以内に線の近くまで戻り線の上で引ける",
           "plan": {
-            "entry": 261620,
-            "stop": 259105,
-            "target": 262105,
-            "stop_pct": 1.04,
-            "target_pct": 0.11,
-            "amount_jpy": 768732,
-            "qty": 2.935999,
-            "pnl_at_target_jpy": -1499,
-            "pnl_at_stop_jpy": -11510,
-            "net_rr": -0.13,
-            "fees_round_trip_jpy": 2306,
+            "entry": 264518,
+            "stop": 261675,
+            "target": 265169,
+            "stop_pct": 1.15,
+            "target_pct": 0.17,
+            "amount_jpy": 693301,
+            "qty": 2.618903,
+            "pnl_at_target_jpy": -931,
+            "pnl_at_stop_jpy": -11163,
+            "net_rr": -0.08,
+            "fees_round_trip_jpy": 2080,
             "flags": [
-              "手数料込みRR -0.13 < 1.5"
+              "手数料込みRR -0.08 < 1.5"
             ]
           },
           "backtest": {
@@ -1119,12 +1230,58 @@
       ],
       "strategy_signals_recent": [
         {
+          "strategy": "D",
+          "name": "出来高急増を伴うブレイクアウト",
+          "timeframe": "1h",
+          "params": "vol_min=3.0,rr=1.5",
+          "bars_ago": 0,
+          "is_latest_bar": true,
+          "signal_bar": "2026-11-29 22:00",
+          "close": 263801,
+          "stop": 258853,
+          "target": 271223,
+          "max_hold_bars": 72,
+          "backtest": {
+            "trades": 99,
+            "win_rate": 0.273,
+            "expectancy_r": -0.494,
+            "expectancy_jpy": -3774.0,
+            "ci95_r_low": -0.765,
+            "ci95_r_high": -0.191,
+            "profit_factor": 0.48,
+            "max_drawdown_pct": 48.17,
+            "p_vs_random": 0.855,
+            "edge_vs_random_r": -0.152,
+            "reliability": "低（検証期間で期待値が明確に負）",
+            "oos_from": "2026-01-20",
+            "oos_to": "2026-11-16",
+            "available": true,
+            "has_edge": false
+          },
+          "plan": {
+            "entry": 263801,
+            "stop": 258853,
+            "target": 271223,
+            "stop_pct": 1.95,
+            "target_pct": 2.73,
+            "amount_jpy": 409397,
+            "qty": 1.550676,
+            "pnl_at_target_jpy": 9937,
+            "pnl_at_stop_jpy": -9857,
+            "net_rr": 1.01,
+            "fees_round_trip_jpy": 1228,
+            "flags": [
+              "手数料込みRR 1.01 < 1.5"
+            ]
+          }
+        },
+        {
           "strategy": "G",
           "name": "時間帯別（日本・欧州・米国）",
           "timeframe": "1h",
           "params": "session=us,filt=none",
-          "bars_ago": 0,
-          "is_latest_bar": true,
+          "bars_ago": 1,
+          "is_latest_bar": false,
           "signal_bar": "2026-11-29 21:00",
           "close": 260410,
           "stop": 257508,
@@ -1146,20 +1303,6 @@
             "oos_to": "2026-11-16",
             "available": true,
             "has_edge": false
-          },
-          "plan": {
-            "entry": 260410,
-            "stop": 257508,
-            "target": null,
-            "stop_pct": 1.19,
-            "target_pct": null,
-            "amount_jpy": 670330,
-            "qty": 2.572076,
-            "pnl_at_target_jpy": null,
-            "pnl_at_stop_jpy": -11057,
-            "net_rr": null,
-            "fees_round_trip_jpy": 2011,
-            "flags": []
           }
         }
       ],
@@ -1167,11 +1310,11 @@
       "decision": "見送り",
       "recommended_amount_jpy": 0,
       "reasons": [
-        "G 時間帯別（日本・欧州・米国） のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、中期（1h/4h）が下降",
+        "D 出来高急増を伴うブレイクアウト のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、手数料込みRR 1.01、中期（1h/4h）が下降",
         "中期（1h/4h）が下降。現物ロングのみなので逆風",
         "この銘柄で、ウォークフォワード検証で期待値が正と確認できた戦略が1つも無い"
       ],
-      "data_as_of": "2026-11-29 22:45"
+      "data_as_of": "2026-11-29 23:00"
     }
   },
   "btc_vs_eth": {
@@ -1184,14 +1327,14 @@
     "relatively_stronger_30d": "BTC（ETH/BTC 比の30日変化 -4.01%）",
     "by_product": {
       "BTC_JPY": {
-        "trend_score_sum": -6,
+        "trend_score_sum": 0,
         "decision": "見送り",
-        "atr_pct_1h": 0.581
+        "atr_pct_1h": 0.677
       },
       "ETH_JPY": {
-        "trend_score_sum": -4,
+        "trend_score_sum": -2,
         "decision": "見送り",
-        "atr_pct_1h": 0.743
+        "atr_pct_1h": 0.829
       }
     },
     "allocation": "どちらにも振り向けない（現金のまま）。両方とも見送り"

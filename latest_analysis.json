@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 22:16",
+  "generated_at": "2026-12-24 22:31",
   "disclaimer": "個人の検証用の機械的な出力。投資助言ではない。取引所への注文は行わない。",
   "rules": {
     "buy_requires": "検証で信頼性『中』の戦略のシグナルが最新確定足で出ている・手数料込みRR>=1.5・中期が下降でない・データ正常",
@@ -18,18 +18,18 @@
       "product": "BTC_JPY",
       "latest_closed": {
         "5m": {
-          "bar": "2026-12-24 22:10",
-          "close": 7851552.0,
+          "bar": "2026-12-24 22:25",
+          "close": 7873554.0,
           "source": "bitflyer"
         },
         "15m": {
-          "bar": "2026-12-24 22:00",
-          "close": 7851552.0,
+          "bar": "2026-12-24 22:15",
+          "close": 7873554.0,
           "source": "bitflyer"
         },
         "30m": {
-          "bar": "2026-12-24 21:30",
-          "close": 7849455.0,
+          "bar": "2026-12-24 22:00",
+          "close": 7873554.0,
           "source": "bitflyer"
         },
         "1h": {
@@ -56,7 +56,7 @@
         },
         "15m": {
           "label": "上昇",
-          "score": 4,
+          "score": 5,
           "structure": "高値・安値とも切り上げ（上昇構造）"
         },
         "30m": {
@@ -540,8 +540,8 @@
           "name": "15分足の安値切り上げ",
           "timeframe": "15m",
           "params": "rr=2.0,htf_min=0",
-          "bars_ago": 0,
-          "is_latest_bar": true,
+          "bars_ago": 1,
+          "is_latest_bar": false,
           "signal_bar": "2026-12-24 22:00",
           "close": 7851552,
           "stop": 7794861,
@@ -563,23 +563,6 @@
             "oos_to": "2026-12-16",
             "available": true,
             "has_edge": false
-          },
-          "plan": {
-            "entry": 7851552,
-            "stop": 7794861,
-            "target": 7964933,
-            "stop_pct": 0.77,
-            "target_pct": 1.39,
-            "amount_jpy": 800000,
-            "qty": 0.10184,
-            "pnl_at_target_jpy": 8730,
-            "pnl_at_stop_jpy": -9357,
-            "net_rr": 0.93,
-            "fees_round_trip_jpy": 2400,
-            "flags": [
-              "損切り幅 0.77% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR 0.93 < 1.5"
-            ]
           }
         },
         {
@@ -587,8 +570,8 @@
           "name": "30分足の安値切り上げ",
           "timeframe": "30m",
           "params": "rr=2.0,htf_min=None",
-          "bars_ago": 0,
-          "is_latest_bar": true,
+          "bars_ago": 1,
+          "is_latest_bar": false,
           "signal_bar": "2026-12-24 21:30",
           "close": 7849455,
           "stop": 7777488,
@@ -610,23 +593,6 @@
             "oos_to": "2026-12-16",
             "available": true,
             "has_edge": false
-          },
-          "plan": {
-            "entry": 7849455,
-            "stop": 7777488,
-            "target": 7993389,
-            "stop_pct": 0.97,
-            "target_pct": 1.78,
-            "amount_jpy": 800000,
-            "qty": 0.101867,
-            "pnl_at_target_jpy": 11841,
-            "pnl_at_stop_jpy": -10910,
-            "net_rr": 1.09,
-            "fees_round_trip_jpy": 2400,
-            "flags": [
-              "損切り幅 0.97% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR 1.09 < 1.5"
-            ]
           }
         }
       ],
@@ -634,28 +600,27 @@
       "decision": "見送り",
       "recommended_amount_jpy": 0,
       "reasons": [
-        "B_15m 15分足の安値切り上げ のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、手数料込みRR 0.93",
-        "B_30m 30分足の安値切り上げ のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、手数料込みRR 1.09",
+        "最新の確定足でシグナルを出した戦略が無い",
         "この銘柄で、ウォークフォワード検証で期待値が正と確認できた戦略が1つも無い"
       ],
-      "data_as_of": "2026-12-24 22:15"
+      "data_as_of": "2026-12-24 22:30"
     },
     "ETH_JPY": {
       "product": "ETH_JPY",
       "latest_closed": {
         "5m": {
-          "bar": "2026-12-24 22:10",
-          "close": 253650.0,
+          "bar": "2026-12-24 22:25",
+          "close": 254012.0,
           "source": "bitflyer"
         },
         "15m": {
-          "bar": "2026-12-24 22:00",
-          "close": 253650.0,
+          "bar": "2026-12-24 22:15",
+          "close": 254012.0,
           "source": "bitflyer"
         },
         "30m": {
-          "bar": "2026-12-24 21:30",
-          "close": 254100.0,
+          "bar": "2026-12-24 22:00",
+          "close": 254012.0,
           "source": "bitflyer"
         },
         "1h": {
@@ -1225,33 +1190,50 @@
       ],
       "strategy_signals_recent": [
         {
-          "strategy": "B_15m",
-          "name": "15分足の安値切り上げ",
-          "timeframe": "15m",
-          "params": "rr=3.0,htf_min=0",
-          "bars_ago": 2,
-          "is_latest_bar": false,
-          "signal_bar": "2026-12-24 21:30",
-          "close": 253729,
-          "stop": 251993,
-          "target": 258936,
+          "strategy": "B_30m",
+          "name": "30分足の安値切り上げ",
+          "timeframe": "30m",
+          "params": "rr=1.5,htf_min=0",
+          "bars_ago": 0,
+          "is_latest_bar": true,
+          "signal_bar": "2026-12-24 22:00",
+          "close": 254012,
+          "stop": 251895,
+          "target": 257188,
           "max_hold_bars": 96,
           "backtest": {
-            "trades": 238,
-            "win_rate": 0.298,
-            "expectancy_r": -0.841,
-            "expectancy_jpy": -3492.0,
-            "ci95_r_low": -1.036,
-            "ci95_r_high": -0.642,
+            "trades": 150,
+            "win_rate": 0.3,
+            "expectancy_r": -0.79,
+            "expectancy_jpy": -3683.0,
+            "ci95_r_low": -1.032,
+            "ci95_r_high": -0.547,
             "profit_factor": 0.41,
-            "max_drawdown_pct": 103.9,
-            "p_vs_random": 0.59,
-            "edge_vs_random_r": -0.025,
+            "max_drawdown_pct": 69.05,
+            "p_vs_random": 0.685,
+            "edge_vs_random_r": -0.062,
             "reliability": "低（検証期間で期待値が明確に負）",
             "oos_from": "2026-01-20",
             "oos_to": "2026-12-16",
             "available": true,
             "has_edge": false
+          },
+          "plan": {
+            "entry": 254012,
+            "stop": 251895,
+            "target": 257188,
+            "stop_pct": 0.91,
+            "target_pct": 1.17,
+            "amount_jpy": 800000,
+            "qty": 3.14694,
+            "pnl_at_target_jpy": 6941,
+            "pnl_at_stop_jpy": -10957,
+            "net_rr": 0.63,
+            "fees_round_trip_jpy": 2400,
+            "flags": [
+              "損切り幅 0.91% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
+              "手数料込みRR 0.63 < 1.5"
+            ]
           }
         },
         {
@@ -1303,10 +1285,11 @@
       "decision": "見送り",
       "recommended_amount_jpy": 0,
       "reasons": [
+        "B_30m 30分足の安値切り上げ のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、手数料込みRR 0.63",
         "G 時間帯別（日本・欧州・米国） のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））",
         "この銘柄で、ウォークフォワード検証で期待値が正と確認できた戦略が1つも無い"
       ],
-      "data_as_of": "2026-12-24 22:15"
+      "data_as_of": "2026-12-24 22:30"
     }
   },
   "btc_vs_eth": {
@@ -1319,7 +1302,7 @@
     "relatively_stronger_30d": "ETH（ETH/BTC 比の30日変化 15.99%）",
     "by_product": {
       "BTC_JPY": {
-        "trend_score_sum": 20,
+        "trend_score_sum": 21,
         "decision": "見送り",
         "atr_pct_1h": 0.739
       },

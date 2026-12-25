@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 17:16",
+  "generated_at": "2026-12-25 17:31",
   "disclaimer": "個人の検証用の機械的な出力。投資助言ではない。取引所への注文は行わない。",
   "rules": {
     "buy_requires": "検証で信頼性『中』の戦略のシグナルが最新確定足で出ている・手数料込みRR>=1.5・中期が下降でない・データ正常",
@@ -18,18 +18,18 @@
       "product": "BTC_JPY",
       "latest_closed": {
         "5m": {
-          "bar": "2026-12-25 17:10",
-          "close": 8045885.0,
+          "bar": "2026-12-25 17:25",
+          "close": 8064401.0,
           "source": "bitflyer"
         },
         "15m": {
-          "bar": "2026-12-25 17:00",
-          "close": 8045885.0,
+          "bar": "2026-12-25 17:15",
+          "close": 8064401.0,
           "source": "bitflyer"
         },
         "30m": {
-          "bar": "2026-12-25 16:30",
-          "close": 8060956.0,
+          "bar": "2026-12-25 17:00",
+          "close": 8064401.0,
           "source": "bitflyer"
         },
         "1h": {
@@ -51,7 +51,7 @@
       "trend_by_timeframe": {
         "5m": {
           "label": "やや上昇",
-          "score": 3,
+          "score": 2,
           "structure": "高値切り上げ・安値切り下げ（拡散）"
         },
         "15m": {
@@ -466,8 +466,8 @@
           "name": "15分足の安値切り上げ",
           "timeframe": "15m",
           "params": "rr=2.0,htf_min=0",
-          "bars_ago": 0,
-          "is_latest_bar": true,
+          "bars_ago": 1,
+          "is_latest_bar": false,
           "signal_bar": "2026-12-25 17:00",
           "close": 8045885,
           "stop": 7993402,
@@ -489,23 +489,6 @@
             "oos_to": "2026-12-16",
             "available": true,
             "has_edge": false
-          },
-          "plan": {
-            "entry": 8045885,
-            "stop": 7993402,
-            "target": 8150851,
-            "stop_pct": 0.7,
-            "target_pct": 1.25,
-            "amount_jpy": 800000,
-            "qty": 0.09938,
-            "pnl_at_target_jpy": 7617,
-            "pnl_at_stop_jpy": -8800,
-            "net_rr": 0.87,
-            "fees_round_trip_jpy": 2400,
-            "flags": [
-              "損切り幅 0.70% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR 0.87 < 1.5"
-            ]
           }
         },
         {
@@ -543,27 +526,27 @@
       "decision": "見送り",
       "recommended_amount_jpy": 0,
       "reasons": [
-        "B_15m 15分足の安値切り上げ のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、手数料込みRR 0.87",
+        "最新の確定足でシグナルを出した戦略が無い",
         "この銘柄で、ウォークフォワード検証で期待値が正と確認できた戦略が1つも無い"
       ],
-      "data_as_of": "2026-12-25 17:15"
+      "data_as_of": "2026-12-25 17:30"
     },
     "ETH_JPY": {
       "product": "ETH_JPY",
       "latest_closed": {
         "5m": {
-          "bar": "2026-12-25 17:10",
-          "close": 255790.0,
+          "bar": "2026-12-25 17:25",
+          "close": 256130.0,
           "source": "bitflyer"
         },
         "15m": {
-          "bar": "2026-12-25 17:00",
-          "close": 255790.0,
+          "bar": "2026-12-25 17:15",
+          "close": 256130.0,
           "source": "bitflyer"
         },
         "30m": {
-          "bar": "2026-12-25 16:30",
-          "close": 255569.0,
+          "bar": "2026-12-25 17:00",
+          "close": 256130.0,
           "source": "bitflyer"
         },
         "1h": {
@@ -590,8 +573,8 @@
         },
         "15m": {
           "label": "上昇",
-          "score": 5,
-          "structure": "高値・安値とも切り上げ（上昇構造）"
+          "score": 4,
+          "structure": "高値切り上げ・安値切り下げ（拡散）"
         },
         "30m": {
           "label": "上昇",
@@ -1145,7 +1128,7 @@
         "最新の確定足でシグナルを出した戦略が無い",
         "この銘柄で、ウォークフォワード検証で期待値が正と確認できた戦略が1つも無い"
       ],
-      "data_as_of": "2026-12-25 17:15"
+      "data_as_of": "2026-12-25 17:30"
     }
   },
   "btc_vs_eth": {
@@ -1158,12 +1141,12 @@
     "relatively_stronger_30d": "ETH（ETH/BTC 比の30日変化 13.13%）",
     "by_product": {
       "BTC_JPY": {
-        "trend_score_sum": 19,
+        "trend_score_sum": 18,
         "decision": "見送り",
         "atr_pct_1h": 0.879
       },
       "ETH_JPY": {
-        "trend_score_sum": 22,
+        "trend_score_sum": 21,
         "decision": "見送り",
         "atr_pct_1h": 0.871
       }

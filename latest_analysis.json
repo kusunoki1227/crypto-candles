@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 05:01",
+  "generated_at": "2026-12-27 05:17",
   "disclaimer": "個人の検証用の機械的な出力。投資助言ではない。取引所への注文は行わない。",
   "rules": {
     "buy_requires": "検証で信頼性『中』の戦略のシグナルが最新確定足で出ている・手数料込みRR>=1.5・中期が下降でない・データ正常",
@@ -12,19 +12,19 @@
     "held_value": 0,
     "available": 800000
   },
-  "backtest_generated_at": "2026-12-26 05:02",
+  "backtest_generated_at": "2026-12-27 05:17",
   "products": {
     "BTC_JPY": {
       "product": "BTC_JPY",
       "latest_closed": {
         "5m": {
-          "bar": "2026-12-27 04:55",
-          "close": 8024594.0,
+          "bar": "2026-12-27 05:10",
+          "close": 8005637.0,
           "source": "bitflyer"
         },
         "15m": {
-          "bar": "2026-12-27 04:45",
-          "close": 8024594.0,
+          "bar": "2026-12-27 05:00",
+          "close": 8005637.0,
           "source": "bitflyer"
         },
         "30m": {
@@ -50,9 +50,9 @@
       },
       "trend_by_timeframe": {
         "5m": {
-          "label": "やや上昇",
-          "score": 2,
-          "structure": "高値・安値とも切り上げ（上昇構造）"
+          "label": "横ばい・方向感なし",
+          "score": -1,
+          "structure": "高値切り下げ・安値切り上げ（収束）"
         },
         "15m": {
           "label": "上昇",
@@ -82,7 +82,7 @@
       },
       "multi_timeframe": {
         "by_timeframe": {
-          "5m": "上昇",
+          "5m": "方向感なし",
           "15m": "上昇",
           "30m": "上昇",
           "1h": "上昇",
@@ -96,7 +96,7 @@
         },
         "aligned": false,
         "conflicts": [
-          "5m/15m/30m/1h/4h足は上昇、1d足は下降。上位足の下降の中の戻り（反発）の可能性"
+          "15m/30m/1h/4h足は上昇、1d足は下降。上位足の下降の中の戻り（反発）の可能性"
         ]
       },
       "levels_1h": {
@@ -532,8 +532,8 @@
           "name": "15分足の安値切り上げ",
           "timeframe": "15m",
           "params": "rr=2.0,htf_min=0",
-          "bars_ago": 0,
-          "is_latest_bar": true,
+          "bars_ago": 1,
+          "is_latest_bar": false,
           "signal_bar": "2026-12-27 04:45",
           "close": 8024594,
           "stop": 8008402,
@@ -555,23 +555,6 @@
             "oos_to": "2026-12-16",
             "available": true,
             "has_edge": false
-          },
-          "plan": {
-            "entry": 8024594,
-            "stop": 8008402,
-            "target": 8056977,
-            "stop_pct": 0.25,
-            "target_pct": 0.35,
-            "amount_jpy": 800000,
-            "qty": 0.099644,
-            "pnl_at_target_jpy": 423,
-            "pnl_at_stop_jpy": -5207,
-            "net_rr": 0.08,
-            "fees_round_trip_jpy": 2400,
-            "flags": [
-              "損切り幅 0.25% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR 0.08 < 1.5"
-            ]
           }
         }
       ],
@@ -579,22 +562,22 @@
       "decision": "見送り",
       "recommended_amount_jpy": 0,
       "reasons": [
-        "B_15m 15分足の安値切り上げ のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、手数料込みRR 0.08",
+        "最新の確定足でシグナルを出した戦略が無い",
         "この銘柄で、ウォークフォワード検証で期待値が正と確認できた戦略が1つも無い"
       ],
-      "data_as_of": "2026-12-27 05:00"
+      "data_as_of": "2026-12-27 05:16"
     },
     "ETH_JPY": {
       "product": "ETH_JPY",
       "latest_closed": {
         "5m": {
-          "bar": "2026-12-27 04:55",
-          "close": 256269.0,
+          "bar": "2026-12-27 05:10",
+          "close": 255330.0,
           "source": "bitflyer"
         },
         "15m": {
-          "bar": "2026-12-27 04:45",
-          "close": 256269.0,
+          "bar": "2026-12-27 05:00",
+          "close": 255330.0,
           "source": "bitflyer"
         },
         "30m": {
@@ -620,13 +603,13 @@
       },
       "trend_by_timeframe": {
         "5m": {
-          "label": "やや上昇",
-          "score": 3,
+          "label": "横ばい・方向感なし",
+          "score": -1,
           "structure": "高値切り下げ・安値切り上げ（収束）"
         },
         "15m": {
-          "label": "上昇",
-          "score": 4,
+          "label": "やや上昇",
+          "score": 2,
           "structure": "高値・安値とも切り上げ（上昇構造）"
         },
         "30m": {
@@ -652,7 +635,7 @@
       },
       "multi_timeframe": {
         "by_timeframe": {
-          "5m": "上昇",
+          "5m": "方向感なし",
           "15m": "上昇",
           "30m": "上昇",
           "1h": "上昇",
@@ -666,7 +649,7 @@
         },
         "aligned": false,
         "conflicts": [
-          "5m/15m/30m/1h/4h足は上昇、1d足は下降。上位足の下降の中の戻り（反発）の可能性"
+          "15m/30m/1h/4h足は上昇、1d足は下降。上位足の下降の中の戻り（反発）の可能性"
         ]
       },
       "levels_1h": {
@@ -1105,8 +1088,8 @@
           "name": "15分足の安値切り上げ",
           "timeframe": "15m",
           "params": "rr=3.0,htf_min=0",
-          "bars_ago": 0,
-          "is_latest_bar": true,
+          "bars_ago": 1,
+          "is_latest_bar": false,
           "signal_bar": "2026-12-27 04:45",
           "close": 256269,
           "stop": 255550,
@@ -1128,23 +1111,6 @@
             "oos_to": "2026-12-16",
             "available": true,
             "has_edge": false
-          },
-          "plan": {
-            "entry": 256269,
-            "stop": 255550,
-            "target": 258425,
-            "stop_pct": 0.36,
-            "target_pct": 0.76,
-            "amount_jpy": 800000,
-            "qty": 3.119224,
-            "pnl_at_target_jpy": 3676,
-            "pnl_at_stop_jpy": -6551,
-            "net_rr": 0.56,
-            "fees_round_trip_jpy": 2400,
-            "flags": [
-              "損切り幅 0.36% < 1.0%（手数料負けしやすい。検証で確認済みの弱点）",
-              "手数料込みRR 0.56 < 1.5"
-            ]
           }
         }
       ],
@@ -1152,10 +1118,10 @@
       "decision": "見送り",
       "recommended_amount_jpy": 0,
       "reasons": [
-        "B_15m 15分足の安値切り上げ のシグナルあり。ただし 検証で優位性が未確認（低（検証期間で期待値が明確に負））、手数料込みRR 0.56",
+        "最新の確定足でシグナルを出した戦略が無い",
         "この銘柄で、ウォークフォワード検証で期待値が正と確認できた戦略が1つも無い"
       ],
-      "data_as_of": "2026-12-27 05:00"
+      "data_as_of": "2026-12-27 05:16"
     }
   },
   "btc_vs_eth": {
@@ -1168,12 +1134,12 @@
     "relatively_stronger_30d": "ETH（ETH/BTC 比の30日変化 13.59%）",
     "by_product": {
       "BTC_JPY": {
-        "trend_score_sum": 14,
+        "trend_score_sum": 11,
         "decision": "見送り",
         "atr_pct_1h": 0.614
       },
       "ETH_JPY": {
-        "trend_score_sum": 18,
+        "trend_score_sum": 12,
         "decision": "見送り",
         "atr_pct_1h": 0.629
       }
